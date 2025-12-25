@@ -95,11 +95,11 @@ export function getDatabaseMenu(){
         name:'分子指纹标签数据库',
         path:'/database/list/fa'
       },
-      {
-        id:3,
-        name:'上传水产品溯源数据库',
-        path:'/database/form/3'
-      },
+      // {
+      //   id:3,
+      //   name:'上传水产品溯源数据库',
+      //   path:'/database/form/3'
+      // },
       {
         id:4,
         name:'分析和可视化',

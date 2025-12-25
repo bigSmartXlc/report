@@ -8,13 +8,13 @@
           <div>Yangtze River aquatic products Traceability Database</div>
         </div>
       </div>
-      <div v-if="isLoggedIn==0">
+      <!-- <div v-if="isLoggedIn==0">
         <el-button class="login" @click="navigateToTarget('/login')">登陆账号</el-button>
-        <!--
+       
         <el-button class="register" @click="navigateToTarget('/register')">立即注册</el-button>
-        -->
-      </div>
-      <div v-else style="display: flex;align-items: center;">
+        
+      </div> -->
+      <!-- <div v-else style="display: flex;align-items: center;">
         <div style="position:relative;cursor: pointer;" @click="navigateToTarget('/database/history')">
           <div class="avatar_container"></div>
           <img class="avatar" src="@/assets/images/icon_record.png" />
@@ -28,7 +28,7 @@
           </div>
         </div>
         <div style="display: inline-block;width: 110px;"><span v-show="!isHovering">{{ userInfo?userInfo.name:'' }}</span></div>
-      </div>
+      </div> -->
     </div>
     <div class="el-menu-bar">
       <el-menu
